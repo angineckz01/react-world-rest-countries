@@ -1,0 +1,22 @@
+.country-container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    border: 2px solid lawngreen;
+    border-radius: 14px;
+    padding: 14px;
+    margin: 14px;
+}
+.flags-container{
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    border: 2px dashed lightseagreen;
+    border-radius: 15px;
+    gap: 5px;
+    margin: 14px;
+    padding: 12px;
+}
+.flags-container img{
+    border: 1px solid salmon;
+    width: 100%;
+    height: 100px;
+}

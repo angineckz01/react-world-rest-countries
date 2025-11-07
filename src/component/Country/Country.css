@@ -1,0 +1,14 @@
+.country{
+    border: 2px solid lightcoral;
+    border-radius: 14px;
+    padding: 14px;
+    margin: 14px;
+}
+.full{
+    width: 100%;
+    background-color: lightblue;
+}
+.visited{
+    color: black;
+    background-color: aquamarine;
+}
